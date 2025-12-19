@@ -1,0 +1,7 @@
+apiVersion: v2
+name: wordpress
+description: A simple WordPress stack with Nginx and MySQL for Kind
+type: application
+version: 0.1.0
+appVersion: "1.0"
+

@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: wordpress
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: wordpress
+  template:
+    metadata:
+      labels:
+        app: wordpress
+    spec:
+      containers:
+      - name: wordpress
+        image: wp-wordpress
+        ports:
+        - containerPort: 9000
+        volumeMounts:
+        - name: wp-storage
+          mountPath: /var/www/html
+      volumes:
+      - name: wp-storage
+        persistentVolumeClaim:
+          claimName: wp-pvc
+

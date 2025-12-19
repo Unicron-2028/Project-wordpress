@@ -1,0 +1,22 @@
+wordpress:
+  image: wp-wordpress
+  replicas: 2
+  containerPort: 9000
+
+mysql:
+  image: wp-mysql
+  rootPassword: rootpassword
+  database: wordpress
+  user: wpuser
+  password: wppassword
+  containerPort: 3306
+
+nginx:
+  image: wp-nginx
+  containerPort: 80
+  nodePort: 30080
+
+pvc:
+  storage: 1Gi
+  path: /tmp/wp-data
+
