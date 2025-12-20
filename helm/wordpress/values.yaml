@@ -19,4 +19,4 @@ nginx:
 pvc:
   storage: 1Gi
   path: /tmp/wp-data
-
+  storageClassName: local-path

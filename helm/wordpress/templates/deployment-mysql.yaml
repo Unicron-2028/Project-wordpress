@@ -14,7 +14,8 @@ spec:
     spec:
       containers:
       - name: mysql
-        image: wp-mysql
+        image: unicron28/mysql
+        imagePullPolicy: IfNotPresent
         env:
         - name: MYSQL_DATABASE
           value: wordpress

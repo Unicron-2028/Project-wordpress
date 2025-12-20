@@ -14,7 +14,8 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: wp-nginx
+        image: unicron28/nginx-new
+        imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 80
 

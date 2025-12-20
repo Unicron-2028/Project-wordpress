@@ -14,7 +14,8 @@ spec:
     spec:
       containers:
       - name: wordpress
-        image: wp-wordpress
+        image: unicron28/wordpress
+        imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 9000
         volumeMounts:
